@@ -1,0 +1,6 @@
+# Core simulation + experiments + visualization.
+# Deliberately minimal: no scipy, no plotly, no ffmpeg. Everything is classical
+# numpy math + matplotlib (with the Pillow GIF writer).
+numpy>=1.24
+matplotlib>=3.7
+pillow>=9.0
